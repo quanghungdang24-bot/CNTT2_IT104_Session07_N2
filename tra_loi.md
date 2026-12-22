@@ -8,4 +8,3 @@
 
 - Về `box-sizing: border-box`: lúc đầu mình chưa để ý kỹ, nhưng bật cái này thì `width: 20rem` của `.dish-card` đã tính luôn cả `padding` lẫn viền bên trái `6px` bên trong, nên thẻ không bị phình ra ngoài khung hẹp và phần nội dung còn `273 px`.
 - Về Cỡ chữ Lớn: khi đổi cỡ chữ gốc của trình duyệt (ví dụ lên `20 px`) rồi reload lại trang, mấy chỗ dùng `rem` như chiều rộng thẻ sẽ giãn ra theo tỷ lệ mới (tầm `400 px`), nhờ vậy đọc đỡ mỏi mắt hơn là khóa cứng `px`.
-```[cite: 1, 2, 3, 4]
